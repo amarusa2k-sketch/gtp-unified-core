@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+node_modules/
+target/
+.next/
+dist/
+.terraform/
+*.tfstate
+*.tfstate.*
+.DS_Store
+.idea/
+.vscode/
